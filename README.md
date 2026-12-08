@@ -39,6 +39,6 @@ The dashboard also provides visual analysis of profitability by category, sub-ca
 ## Repository Contents
 
 - `retail_sales_analysis.sql` - SQL queries used for customer, product, regional, and discount analysis
-- `Retail Analysis Results.xlsx.xlsx` - Excel workbook containing analysis results, insights, and business recommendations
+- `Retail Analysis Results.xlsx` - Excel workbook containing analysis results, insights, and business recommendations
 - `Retail Sales Analytics Dashboard.pbix` - Interactive Power BI dashboard
 - `Sample - Superstore (2).csv` - Source dataset
